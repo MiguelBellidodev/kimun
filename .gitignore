@@ -11,3 +11,6 @@ dist
 .freebuff
 .wrangler
 .cloud-attachments
+
+.vercel
+.env*
